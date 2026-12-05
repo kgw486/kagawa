@@ -1,0 +1,48 @@
+
+/* ページ全体 */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* ヘッダー */
+header {
+    background-color: #263b50;
+    color: white;
+    padding: 20px;
+}
+
+/* ナビゲーション */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* メインコンテンツ */
+main {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* 各セクション */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* 見出し */
+h2 {
+    color: #263b50;
+}
+
+/* フッター */
+footer {
+    background-color: #263b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
